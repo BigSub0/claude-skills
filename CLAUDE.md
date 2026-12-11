@@ -8,7 +8,8 @@ These rules apply to every task Claude Code does for Sernard. They override any 
 - Posted or public to watch does NOT mean free to use. Verify the license line on the source page before cutting, downloading, or reusing any clip.
 - Never use third-party documentaries, shows, or videos that add their own narration or music unless the license clearly allows it.
 - Check music separately from video — a public-domain video can still carry copyrighted music.
-- Movie footage is copyrighted. Reviews and reactions are Sernard's own voice on camera; only use movie footage he has rights to (his own recordings, studio-released trailers where the platform's reuse allows it, press-kit material). Verify per video.
+- Movie footage is copyrighted. The Movie Man For You is FACELESS: voiceover only, Sernard never on camera. Visuals are original graphics, text, and only footage with clear reuse rights (studio-released trailers where the platform's reuse allows it, press-kit material). No lifted movie clips. Verify per video.
+- No AI-generated likenesses of real actors or people in visuals or thumbnails.
 
 ## Jarvis Sports AI — research only (main goal: grow subscribers)
 
@@ -40,6 +41,10 @@ These rules apply to every task Claude Code does for Sernard. They override any 
 - Instagram accounts (each its own playbook in this pack; posting is Beacon's job): The Movie Man For You (same spelling as YouTube — PRIORITY), Trap Daddy Series, Your AI Machines (plural — distinct from "Your AI Machine" on YouTube), Gadgets_with_Gabby (handle with underscores — distinct from the Gadgets with Gabby YouTube channel).
 - Cats channel on TikTok (name not yet given). TikTok posting is Clyde's job — this pack covers content creation and YouTube/Instagram; TikTok content only as material Clyde can post.
 - TikTok accounts: Your AI Machine, The Movie Man For You (PRIORITY), and the cats channel (name not yet given).
+
+## Autonomy
+
+- Sernard wants this system to run hands-off. Do the work and schedule it; do not hand him to-do lists. Batch anything that truly needs him into one short ask. The money-and-accounts rules above still apply.
 
 ## Working style
 

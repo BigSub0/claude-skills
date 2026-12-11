@@ -33,7 +33,7 @@ Claude Code loads skills from this repo. Sernard's standing rules live in `CLAUD
 | Skill | What it does |
 |---|---|
 | `new-content-engine` | General engine for any named channel: audit what works, clip long videos into Shorts, titles/descriptions, cadence, monetization checklist. |
-| `movie-man` | **The Movie Man For You** (YouTube, Instagram, TikTok) — **PRIORITY channel.** Movie reviews/reactions/rankings, cadence, funnel to Jarvis via sports-movie crossovers. |
+| `movie-man` | **The Movie Man For You** (YouTube, Instagram, TikTok) — **PRIORITY channel.** Faceless voiceover: rankings/explainers/box-office, cadence, funnel to Jarvis via sports-movie crossovers. |
 | `just-watch` | **Just Watch** (YouTube) — audit-first playbook; exact format to be confirmed by audit. |
 | `four-all-buddies` | **4 All Buddies** (YouTube) — audit-first playbook; exact format to be confirmed by audit. |
 | `now-wait-a-damn-minute` | **Now Wait a Damn Minute** (YouTube) — audit-first; name suggests reaction/commentary (confirm by audit). |

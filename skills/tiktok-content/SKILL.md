@@ -37,7 +37,7 @@ Sernard's TikTok accounts (confirmed Dec 9, 2026):
 
 - Reaction moments and hot takes, 15–45 seconds. Shock face + the moment, first 2 seconds.
 - Opening-weekend content goes up opening weekend — timing matters more than polish here.
-- Movie footage is copyrighted: Sernard's own face/voice on camera only; only use movie footage he has rights to. Verify per video.
+- Movie footage is copyrighted. Movie Man content is faceless voiceover — Sernard is not on camera. Only use footage with clear reuse rights (trailers where allowed, press kits) or original graphics. Verify per video.
 
 ### Cats channel (TikTok)
 

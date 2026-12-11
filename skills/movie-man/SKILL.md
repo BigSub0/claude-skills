@@ -1,30 +1,42 @@
 ---
 name: movie-man
-description: "PRIORITY — new-content playbook for 'The Movie Man For You' — Sernard's movie channel on YouTube, Instagram, and TikTok. Movie clips/reviews/reactions content engine, posting cadence, and funnel toward Jarvis Sports AI subscribers."
+description: "PRIORITY — new-content playbook for 'The Movie Man For You' — Sernard's FACELESS movie channel (voiceover only) on YouTube, Instagram, and TikTok. Rankings, explainers, box-office/release content engine, posting cadence, and funnel toward Jarvis Sports AI subscribers."
 ---
 
 # The Movie Man For You
 
-Sernard's movie channel: YouTube, Instagram, and TikTok. Movie content — reviews, reactions, rankings, clips.
+Sernard's movie channel: YouTube, Instagram, and TikTok. **Faceless** — voiceover over original visuals. Sernard is never on camera and does not film anything.
 
 > **PRIORITY channel.** Sernard flagged The Movie Man For You as a priority. Work on this channel first when choosing between channels.
 
-## Content engine
+## Content engine — faceless, voiceover only
+
+Every video is a written script + voiceover + visuals. Claude writes the scripts. No step needs Sernard on camera.
 
 ### Formats (repeat what works, audit first)
 
-1. **Reviews** (8–15 min long video) — one movie, plain verdict, best scene, worst scene, who it is for. Spoiler warning up front when needed.
-2. **Reactions** (first-watch reactions, 10–20 min) — genuine first impressions, cut into 3–5 Shorts.
-3. **Rankings/lists** (10–15 min) — top 5s, best/worst of a genre, actor, or decade. Lists travel well as Shorts.
-4. **Shorts/Reels** (30–60 sec) — one hot take, one scene reaction, one ranking entry. Cut from the long videos with the `youtube-clipping` skill.
+1. **Rankings/lists** (8–12 min) — top 5s/10s: best of a genre, a franchise, an actor's films, a decade. Built from verifiable facts (release dates, box office, critic scores, awards). Cite sources in the description.
+2. **Explainers** (8–12 min) — "everything to know before X," franchise timelines, release-date news. Facts checked live the same day.
+3. **Box-office / release-week roundups** (5–8 min) — what opened, what it made (Box Office Mojo / The Numbers), what's coming next week.
+4. **Shorts/Reels** (30–60 sec) — one ranking entry, one fact, one release update. Cut from the long videos.
 
-### Footage rule — read this first
+Never invent a score, box-office number, quote, or release date. Never present a made-up opinion as Sernard's personal take. If a fact can't be verified live, leave it out.
 
-- Reviews and reactions are filmed by Sernard himself (his face, his voice, his take). That is the content.
-- Movie footage is copyrighted. Do NOT lift movie clips from films and post them as content. Use only footage Sernard has rights to: his own recordings, studio-released trailers where the platform's reuse allows it, or press-kit material. Verify per video. When in doubt, keep it to original commentary with no movie footage.
-- The standing license rule applies: only his own footage, CC BY (with credit), or public domain. Posted/public to watch does not mean free to use.
+### Voiceover
 
-## Posting cadence (starter proposal — adjust with Sernard)
+- One consistent voice for the channel (licensed AI text-to-speech or a hired voice). Choose it once and keep it.
+- The voice tool must be licensed for commercial YouTube use. Never clone or imitate a real person's voice (no celebrity or actor sound-alikes).
+- Turn on YouTube's "altered or synthetic content" disclosure where it applies.
+
+### Visuals and footage rule — read this first
+
+- Movie footage is copyrighted. Do NOT lift clips from films — the fastest way for a faceless movie channel to get struck or demonetized.
+- Allowed: original motion graphics, text, charts, commercially licensed stock, studio-released trailers only where the platform's reuse terms allow it, press-kit stills. Verify per video; note sources in the description.
+- No AI-generated likenesses of real actors or people.
+- The standing license rule applies: only owned, licensed, CC BY (with credit), or public-domain material. Posted/public to watch does not mean free to use.
+- YouTube's reused-content policy: the script, structure, and research are the original value. A trailer slideshow with a flat read gets demonetized.
+
+## Posting cadence (starter proposal)
 
 - Long videos: 2 per week, same days each week.
 - Shorts: 3–5 per week, cut from the long videos.
@@ -33,22 +45,21 @@ Sernard's movie channel: YouTube, Instagram, and TikTok. Movie content — revie
 
 ## Instagram
 
-- **Reels:** repost the Shorts, 3–5 per week. Same hook-first cut, captions on.
-- **Grid posts:** one still + short review per long video (poster-style graphic, 2–3 sentence verdict, no spoilers without warning).
-- **Stories:** polls ("watch or skip?"), behind-the-scenes, opening-weekend countdowns.
-- **Captions:** plain verdict first, then the detail. Hashtags: movie title, genre, #MovieReview — a few, relevant ones only.
-- Instagram posting itself is Beacon's job. Claude Code prepares the Reels, graphics, and captions; Beacon posts them.
+- **Reels:** repost the Shorts, 3–5 per week. Hook-first cut, captions on.
+- **Grid posts:** one graphic per long video (poster-style, 2–3 sentence summary, no spoilers without warning).
+- **Stories:** polls ("which ranks higher?"), opening-weekend countdowns.
+- **Captions:** the hook first, then the detail. Hashtags: movie title, genre, #Movies — a few relevant ones only.
+- Instagram posting itself is Beacon's job.
 
 ## Funnel toward Jarvis Sports AI subscribers
 
-- **Sports-movie crossovers** — the natural bridge. Sports films, athlete biopics, underdog stories: review the movie, then point at the research. Example angle: "If you like underdog stories, the free research sample at jarvissportsai.com is the same idea — real numbers, no hype."
-- **End screens and descriptions** — every long video links the Jarvis free sample in the description and the end screen where it fits.
-- **Pinned comment** — on crossover videos, pin the free-sample link.
-- **Never force it** — most movie videos should just be good movie videos. The funnel works because the channel grows; a forced pitch in every video kills the channel.
+- **Sports-movie crossovers** — the natural bridge. Sports films, athlete biopics, data/analytics stories (e.g. Moneyball). Cover the movie, then one line pointing at the research: "Real numbers over hype — that's the idea behind the free research sample at jarvissportsai.com."
+- **Descriptions and end screens** — link the Jarvis free sample where it fits; pin it on crossover videos.
+- **Never force it** — most videos should just be good movie videos.
 - Jarvis copy stays research-only: "free sports research sample." Never pick language, never sportsbook lines.
 
 ## Titles and thumbnails
 
-- Titles: movie name + plain verdict or question ("Is [Movie] Actually Good?"). Specific beats clever.
-- Thumbnails: Sernard's reaction face + movie title text. Keep text to 3–4 words.
+- Titles: specific beats clever ("Every Dune Movie Ranked," "What to Know Before Avengers: Doomsday").
+- Thumbnails: bold 3–4 word text over an original graphic or a licensed still. No faces (the channel is faceless) and no AI likenesses of real actors.
 - Never promise what the video does not deliver.
