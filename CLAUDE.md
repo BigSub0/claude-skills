@@ -20,7 +20,8 @@ These rules apply to every task Claude Code does for Sernard. They override any 
 - NEVER add a sportsbook line, a betting recommendation, an invented result, or a grade.
 - Do not use the JARVIS sheet's Safe/Boost thresholds as book lines — they are far too low and unverified. Always verify the real line live first (ESPN / DraftKings / FanDuel).
 - Do not invent a daily pick, line, or result from jarvissportsai.com. Use only verified public research cards, checked live the same day.
-- Instagram is Beacon's job; TikTok stays with Clyde. Do not post to TikTok.
+- Instagram is Beacon's job; TikTok stays with Clyde — EXCEPT The Movie Man For You: since 2026-12-11, at Sernard's direction, Claude posts Movie Man's Instagram (themovieman4u) and TikTok (themovieman4u) through Metricool (brand "The Movie Man For You"). Beacon is off Movie Man; he keeps the other Instagram accounts. Do not post to any other TikTok account.
+- Movie Man has no YouTube connection in Metricool. Never post Movie Man content to the 4 All Buddies YouTube channel.
 
 ## Never invent
 
