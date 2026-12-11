@@ -10,7 +10,7 @@ environment's network proxy. Never put a key in this file or in a script JSON.
 Visuals are original graphics only (text on branded backgrounds). No movie clips,
 no third-party footage, no AI likenesses of real people.
 """
-import argparse, base64, json, os, subprocess, sys, textwrap, urllib.request
+import argparse, base64, json, os, subprocess, sys, textwrap, urllib.error, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 VOICE_ID = "biKLewnnByK5HKygUg3x"  # "BigSub" - Sernard's own ElevenLabs clone
@@ -42,8 +42,14 @@ def tts(text, voice, out_mp3, out_align):
                        "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}).encode()
     req = urllib.request.Request(API.format(voice=voice), data=body, method="POST",
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.load(r)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:500]
+        if "quota" in detail.lower():
+            sys.exit(f"ELEVENLABS_QUOTA_EXCEEDED: out of ElevenLabs credits. {detail}")
+        sys.exit(f"ELEVENLABS_ERROR {e.code}: {detail}")
     open(out_mp3, "wb").write(base64.b64decode(data["audio_base64"]))
     align = data.get("alignment") or data.get("normalized_alignment")
     json.dump(align, open(out_align, "w"))
