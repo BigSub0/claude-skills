@@ -1,0 +1,22 @@
+{
+  "channel": "movie-man",
+  "channel_label": "The Movie Man For You",
+  "slug": "2026-12-15-dunesday-short",
+  "format": "short",
+  "title": "Dunesday Is Friday: Avengers: Doomsday vs Dune: Part Three #shorts",
+  "thumbnail_text": "Dunesday Is Friday",
+  "description": "Two of the biggest movies of the year open on the same day: Avengers: Doomsday and Dune: Part Three both hit theaters Friday, December 18. Which one are you seeing first? Comment below.",
+  "jarvis_cta": false,
+  "sources": [
+    "Avengers: Doomsday release date (Disney): https://movies.disney.com/avengers-doomsday",
+    "Dune: Part Three, Dec 18 (Cinemark): https://www.cinemark.com/movies/dune-part-three",
+    "Jumanji 3 moves to Christmas (TheWrap): https://www.thewrap.com/creative-content/movies/jumanji-3-new-release-date-christmas/"
+  ],
+  "scenes": [
+    {"show": "Dunesday is Friday.", "sub": "Two giant movies. One weekend.", "say": "This Friday, two of the biggest movies of the year open on the exact same day."},
+    {"tag": "1", "show": "Avengers: Doomsday", "sub": "In theaters December 18", "say": "First up, Avengers: Doomsday. Marvel moved it from May all the way to December eighteenth."},
+    {"tag": "2", "show": "Dune: Part Three", "sub": "In theaters December 18", "say": "And on that same day, Dune: Part Three, Denis Villeneuve's next chapter in the Dune saga."},
+    {"show": "Jumanji 3 got out of the way.", "sub": "Now opening Christmas Day", "say": "Jumanji three was supposed to be in this fight too, but Sony moved it to Christmas Day."},
+    {"show": "Which one are you seeing first?", "sub": "Comment Doomsday or Dune.", "say": "So which one are you seeing first? Doomsday, or Dune? Drop it in the comments, and follow for the box office numbers next week."}
+  ]
+}
