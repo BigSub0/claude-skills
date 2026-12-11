@@ -10,7 +10,7 @@ Sernard's TikTok accounts (confirmed Dec 9, 2026):
 | Account | What it is | Playbook |
 |---|---|---|
 | **Your AI Machine** | AI tools/tech | See `your-ai-machine` skill — TikTok cuts of the same demos |
-| **The Movie Man For You** | Movies (PRIORITY) | See `movie-man` skill — TikTok cuts of reviews/reactions |
+| **The Movie Man For You** | Movies (PRIORITY) | See `movie-man` skill — faceless voiceover cuts of rankings/explainers |
 | **Cats channel** | Cats (name not yet given) | See `cats-shorts` skill |
 
 ## The rule
@@ -35,9 +35,9 @@ Sernard's TikTok accounts (confirmed Dec 9, 2026):
 
 ### The Movie Man For You (TikTok) — PRIORITY
 
-- Reaction moments and hot takes, 15–45 seconds. Shock face + the moment, first 2 seconds.
+- Hot takes and "wait a minute" moments, 15–45 seconds. Voiceover hook in the first 2 seconds (faceless).
 - Opening-weekend content goes up opening weekend — timing matters more than polish here.
-- Movie footage is copyrighted. Movie Man content is faceless voiceover — Sernard is not on camera. Only use footage with clear reuse rights (trailers where allowed, press kits) or original graphics. Verify per video.
+- Movie footage is copyrighted. All content is faceless voiceover (ElevenLabs, Sernard's voice clone) — Sernard is never on camera. Only use footage with clear reuse rights (trailers where allowed, press kits) or original graphics. Verify per video.
 
 ### Cats channel (TikTok)
 

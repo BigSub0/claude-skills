@@ -27,7 +27,7 @@ The name suggests a trap music / Atlanta trap culture series — episodes, react
 
 ## Step 3 — Music and footage rule (read first)
 
-- Do NOT use copyrighted songs or music videos as content. Reactions and commentary are Sernard's own voice on camera; any music heard must be licensed, his own, or public domain.
+- Do NOT use copyrighted songs or music videos as content. Reactions and commentary are faceless voiceover (ElevenLabs, Sernard's voice clone); any music heard must be licensed, his own, or public domain.
 - The standing license rule applies: only his own footage, CC BY (with credit), or public domain. Posted/public to watch does not mean free to use.
 
 ## Step 4 — Posting

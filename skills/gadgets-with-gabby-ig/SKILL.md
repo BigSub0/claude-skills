@@ -38,4 +38,4 @@ Instagram posting is Beacon's job. Claude Code prepares the Reels, carousels, an
 ## Step 5 — Growth and monetization
 
 - Track weekly: reach, saves, shares, follows gained, winning format. Saves and shares matter more than likes.
-- Affiliate links for gadgets shown on camera are a natural monetization path here — disclose them, and only recommend gadgets that were actually tested.
+- Affiliate links for gadgets shown in a video are a natural monetization path here — disclose them, and only recommend gadgets that were actually tested.

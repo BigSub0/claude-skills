@@ -23,8 +23,8 @@ Follow the `new-content-engine` skill with what the audit found:
 
 - 3 content pillars from the channel's own winners. If the audit confirms reaction/commentary, pillars could be: wild-moment reactions, hot takes, and "wait a minute" breakdowns — but only if the evidence supports them.
 - 1–2 long videos per week (8–20 min), same days each week.
-- 3–5 Shorts per week cut from the long videos (`youtube-clipping` skill). Reaction moments are ideal Shorts: the shock face + the moment, first 2 seconds.
-- Titles plain and specific; thumbnails with a clear reaction face + 3–4 words of text.
+- 3–5 Shorts per week cut from the long videos (`youtube-clipping` skill). "Wait a minute" moments are ideal Shorts: the moment + a voiceover hook in the first 2 seconds (faceless).
+- Titles plain and specific; thumbnails with a clear subject or graphic + 3–4 words of text (faceless — no on-camera face).
 
 ## Step 3 — Posting cadence (starter proposal — adjust with Sernard)
 

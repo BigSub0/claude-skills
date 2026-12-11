@@ -24,7 +24,7 @@ Follow the `new-content-engine` skill with what the audit found:
 - 3 content pillars from the channel's own winners. If the audit confirms AI tools/tech, pillars could be: tool demos, "do this with AI" how-tos, and AI news explained plainly — but only if the evidence supports them.
 - 1–2 long videos per week (8–20 min), same days each week.
 - 3–5 Shorts per week cut from the long videos (`youtube-clipping` skill). Tool demos cut into 60-second "try this" Shorts.
-- This pack's Nick Saraev playbooks are the source material: the marketing skills, SEO, and AI-search skills can all become video topics — but only present tools that were verified here, and state each tool's real price and catch on camera. Never repeat a reel's hype claim as fact.
+- This pack's Nick Saraev playbooks are the source material: the marketing skills, SEO, and AI-search skills can all become video topics — but only present tools that were verified here, and state each tool's real price and catch in the voiceover. Never repeat a reel's hype claim as fact.
 - Titles plain and specific; thumbnails with the tool/result + 3–4 words of text.
 
 ## Step 3 — Posting cadence (starter proposal — adjust with Sernard)
@@ -45,4 +45,4 @@ Follow the `new-content-engine` skill with what the audit found:
 - Verify current YouTube Partner Program thresholds before claiming monetization.
 - Fix the free levers first: playlists, end screens, pinned comments, channel trailer, About links.
 - Track weekly: views, watch time, subscribers gained, winning format. Double down on the winner.
-- Affiliate links for tools shown on camera are a natural monetization path here — disclose them, and only recommend tools that were actually verified.
+- Affiliate links for tools shown in a video are a natural monetization path here — disclose them, and only recommend tools that were actually verified.

@@ -44,5 +44,5 @@ Follow the `new-content-engine` skill with what the audit found:
 
 - Verify current YouTube Partner Program thresholds before claiming monetization.
 - Fix the free levers first: playlists, end screens, pinned comments, channel trailer, About links.
-- Affiliate links for gadgets shown on camera are a natural monetization path here — disclose them, and only recommend gadgets that were actually tested.
+- Affiliate links for gadgets shown in a video are a natural monetization path here — disclose them, and only recommend gadgets that were actually tested.
 - Track weekly: views, watch time, subscribers gained, winning format. Double down on the winner.

@@ -20,7 +20,7 @@ Follow the `new-content-engine` skill with what the audit found:
 - 3 content pillars from the channel's own winners.
 - 1–2 long videos per week (8–20 min), same days each week.
 - 3–5 Shorts per week cut from the long videos (`youtube-clipping` skill).
-- Titles plain and specific; thumbnails with a clear face or subject + 3–4 words of text.
+- Titles plain and specific; thumbnails with a clear subject or graphic + 3–4 words of text (channels are faceless — no on-camera face).
 
 ## Step 3 — Posting cadence (starter proposal — adjust with Sernard)
 

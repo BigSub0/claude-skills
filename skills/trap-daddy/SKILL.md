@@ -24,11 +24,11 @@ Follow the `new-content-engine` skill with what the audit found:
 - 3 content pillars from the channel's own winners. If the audit confirms trap music/culture, pillars could be: new-music reactions, trap rankings/lists, and Atlanta culture commentary — but only if the evidence supports them.
 - 1–2 long videos per week (8–20 min), same days each week.
 - 3–5 Shorts per week cut from the long videos (`youtube-clipping` skill). Reaction moments and ranking entries make natural Shorts.
-- Titles plain and specific; thumbnails with a clear face or subject + 3–4 words of text.
+- Titles plain and specific; thumbnails with a clear subject or graphic + 3–4 words of text (channels are faceless — no on-camera face).
 
 ## Step 3 — Music and footage rule (read first)
 
-- Do NOT use copyrighted songs or music videos as content. Reviews, reactions, and commentary are Sernard's own voice on camera; any music heard must be licensed, his own, or public domain.
+- Do NOT use copyrighted songs or music videos as content. Reviews, reactions, and commentary are faceless voiceover (ElevenLabs, Sernard's voice clone); any music heard must be licensed, his own, or public domain.
 - The standing license rule applies: only his own footage, CC BY (with credit), or public domain. Posted/public to watch does not mean free to use.
 
 ## Step 4 — Posting cadence (starter proposal — adjust with Sernard)

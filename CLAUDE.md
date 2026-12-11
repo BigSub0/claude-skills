@@ -8,7 +8,9 @@ These rules apply to every task Claude Code does for Sernard. They override any 
 - Posted or public to watch does NOT mean free to use. Verify the license line on the source page before cutting, downloading, or reusing any clip.
 - Never use third-party documentaries, shows, or videos that add their own narration or music unless the license clearly allows it.
 - Check music separately from video — a public-domain video can still carry copyrighted music.
-- Movie footage is copyrighted. The Movie Man For You is FACELESS: voiceover only, Sernard never on camera. Visuals are original graphics, text, and only footage with clear reuse rights (studio-released trailers where the platform's reuse allows it, press-kit material). No lifted movie clips. Verify per video.
+- ALL channels are FACELESS. Sernard is never on camera on any channel. Every video is a script + voiceover + visuals.
+- Voiceover: ElevenLabs, using Sernard's own voice clone. Never clone or imitate anyone else's voice. Turn on the platform's AI/synthetic-content disclosure where it applies.
+- Movie footage is copyrighted. Visuals are original graphics, text, licensed stock, and only footage with clear reuse rights (studio-released trailers where the platform's reuse allows it, press-kit material). No lifted movie clips. Verify per video.
 - No AI-generated likenesses of real actors or people in visuals or thumbnails.
 
 ## Jarvis Sports AI — research only (main goal: grow subscribers)

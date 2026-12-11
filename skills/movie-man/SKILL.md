@@ -24,9 +24,10 @@ Never invent a score, box-office number, quote, or release date. Never present a
 
 ### Voiceover
 
-- One consistent voice for the channel (licensed AI text-to-speech or a hired voice). Choose it once and keep it.
-- The voice tool must be licensed for commercial YouTube use. Never clone or imitate a real person's voice (no celebrity or actor sound-alikes).
+- ElevenLabs, using Sernard's own voice clone — the same voice on every video.
+- Never clone or imitate anyone else's voice (no celebrity or actor sound-alikes).
 - Turn on YouTube's "altered or synthetic content" disclosure where it applies.
+- Scripts are written for voiceover: short sentences, numbers spelled the way they should be read, a pause marker between sections.
 
 ### Visuals and footage rule — read this first
 
