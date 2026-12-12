@@ -1,0 +1,22 @@
+{
+  "channel": "movie-man",
+  "channel_label": "The Movie Man For You",
+  "slug": "2026-12-12-nosferatu-test-short",
+  "format": "short",
+  "title": "The Vampire Movie a Court Ordered Destroyed #shorts",
+  "thumbnail_text": "Ordered Destroyed",
+  "description": "In 1922, Nosferatu turned Dracula into a movie without permission. Bram Stoker's widow sued and won, and a German court ordered every copy destroyed. A few prints survived, and that's the only reason we can still watch it. Follow for more movie history.",
+  "jarvis_cta": false,
+  "sources": [
+    "Try as she might, Bram Stoker's widow couldn't kill Nosferatu (NPR, 2022-03-15): https://www.npr.org/2022/03/15/1086605684/try-as-she-might-bram-stokers-widow-couldnt-kill-nosferatu",
+    "Nosferatu Is Found to Have Violated Dracula Copyright (EBSCO Research Starters): https://www.ebsco.com/research-starters/film/nosferatu-found-have-violated-dracula-copyright",
+    "Footage: Nosferatu (1922), dir. F. W. Murnau — public domain in the US — via Wikimedia Commons (file and license listed in the description credits)"
+  ],
+  "scenes": [
+    {"show": "Ordered destroyed.", "sub": "Nosferatu, 1922", "say": "In nineteen twenty-two, a German court case made this movie a target. Every copy was supposed to be destroyed."},
+    {"tag": "1", "show": "Dracula, without permission", "sub": "Directed by F. W. Murnau", "say": "Nosferatu was Dracula with the names changed. The filmmakers never got the rights from Bram Stoker's estate."},
+    {"tag": "2", "show": "The widow sued", "sub": "And she won", "say": "Stoker's widow, Florence, sued. She won, and the court ordered the prints destroyed."},
+    {"tag": "3", "show": "Some prints survived", "sub": "Copies had already left Germany", "say": "But copies had already crossed borders. A few survived, and that's the only reason we can still watch it."},
+    {"show": "Over a hundred years later", "sub": "Follow for more movie history", "say": "Over a hundred years later, it's still one of the most famous vampire movies ever made. Follow for more movie history."}
+  ]
+}
