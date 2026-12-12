@@ -12,6 +12,8 @@ These rules apply to every task Claude Code does for Sernard. They override any 
 - Voiceover: ElevenLabs, using Sernard's own voice clone. Never clone or imitate anyone else's voice. Turn on the platform's AI/synthetic-content disclosure where it applies.
 - Movie footage is copyrighted. Visuals are original graphics, text, licensed stock, and only footage with clear reuse rights (studio-released trailers where the platform's reuse allows it, press-kit material). No lifted movie clips. Verify per video.
 - No AI-generated likenesses of real actors or people in visuals or thumbnails.
+- Video editing: use HyperFrames (skills in .claude/skills/) for Movie Man For You, Trap Daddy and Jarvis — cuts, captions, motion graphics, sound effects from one prompt, on Sernard's own clips, CC BY footage (credited) or public-domain footage only. Never use `reverse-any-video` to rebuild or copy anyone else's video, and never use `media-use` avatars or any AI likeness of a real person (set by Sernard 2026-12-12).
+- Instagram Agent pack: only `ig-reel` (scripts, hooks) and `ig-caption` are installed. Never connect the PostZen MCP server or any other publishing service through them; Movie Man posting stays on Metricool.
 
 ## Jarvis Sports AI — research only (main goal: grow subscribers)
 

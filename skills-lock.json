@@ -40,6 +40,22 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "ig-caption": {
+      "commit": "b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786",
+      "computedHash": "ac918c50aae15100a2a8c3bb038dc15b34cbd2ca16fd66ff2a2e5de30a91583f",
+      "installMode": "copy",
+      "skillPath": "skills/ig-caption/SKILL.md",
+      "source": "postzen-dev/instagram-agent-skill",
+      "sourceType": "github"
+    },
+    "ig-reel": {
+      "commit": "b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786",
+      "computedHash": "c715ddd0404d3678a02635a176aee733ee5763318e6f3e66bed4cbebdff92c54",
+      "installMode": "copy",
+      "skillPath": "skills/ig-reel/SKILL.md",
+      "source": "postzen-dev/instagram-agent-skill",
+      "sourceType": "github"
+    },
     "last30days": {
       "commit": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
       "computedHash": "d54c9ae94dc6bc8e5b2a3fe32e653bfc7977a4d311c07f7599f5612c2fc32ee9",
